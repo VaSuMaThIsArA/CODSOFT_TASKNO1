@@ -470,3 +470,33 @@ section{
         flex-direction: column;
     }
 }
+@media (max-width: 768px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    .home-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .home-content {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .about {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .about-img img {
+        max-width: 100%;
+        height: auto;
+    }
+}
