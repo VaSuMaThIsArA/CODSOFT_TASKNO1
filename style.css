@@ -53,6 +53,14 @@ span{
     background-clip:text;
     color:transparent;
 }
+.menu-btn{
+    display:block;
+    background:transparent;
+    border:none;
+    color:#a000a0;
+    font-size:35px;
+    cursor:pointer;
+}
 .navbar a{
     font-size: 1.8rem;
     color: var(--text-color);
