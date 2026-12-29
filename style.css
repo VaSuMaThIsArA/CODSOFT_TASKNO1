@@ -481,6 +481,12 @@ section{
     * {
         box-sizing: border-box;
     }
+    .navbar{
+        display:none;
+    }
+    .navbar .active{
+        display:block;
+    }
 
     .home-content h1 {
         font-size: 2.5rem;
